@@ -31,6 +31,7 @@
     <nav class="nav-inner" aria-label="Navegación principal">
       <a href="#" class="nav-logo" aria-label="Volver al inicio">diego palomino<span class="dot" aria-hidden="true">.</span></a>
       <div class="nav-links" id="nav-menu">
+        <a href="#hero-interactive-universe">Panel interactivo</a>
         <a href="#habilidades">Habilidades</a>
         <a href="#mapa">Proyectos &amp; retos</a>
         <a href="#contacto" class="nav-cta">Hablemos</a>
@@ -42,6 +43,146 @@
   <main id="main-content">
 
 
+<section class="iso-fullscreen-hero" id="hero-interactive-universe" aria-label="Menú interactivo de pantalla completa: El taller de Diego">
+  
+  <div class="iso-fullscreen-stage" id="iso-viewport">
+    
+    <svg viewBox="0 0 1024 572" class="iso-fullscreen-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escena interactiva de pantalla completa con Diego levantándose y caminando hacia cada isla">
+      
+      <defs>
+        <filter id="iso-focus-glow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.5" />
+          <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#2e7d59" flood-opacity="0.7" />
+        </filter>
+      </defs>
+
+      <image href="hero-isometric-islands.jpg" width="1024" height="572" class="iso-base-scene" preserveAspectRatio="none" />
+
+      
+
+      <a href="#wavebrok" class="iso-island" data-island="wavebrok" data-name="BBDD Wavebrok" data-hint="Reducción del 99,24% y normalización 3FN en SQL Server" data-target="#wavebrok" role="button" tabindex="0" aria-label="Ir a la sección de BBDD Wavebrok">
+        <g class="iso-island-g" id="iso-group-wavebrok" style="transform-origin: 695px 150px;">
+          <polygon points="585,15 810,15 810,310 585,310" fill="transparent" class="iso-hit-area" />
+          <polygon points="585,15 810,15 810,310 585,310" fill="none" stroke="rgba(46,124,89,0)" stroke-width="2.5" class="iso-outline" />
+
+          <rect x="702" y="196" width="48" height="15" rx="3" fill="rgba(239, 68, 68, 0.15)" stroke="#ef4444" stroke-width="0.8" class="anim-pulse-badge" />
+        </g>
+      </a>
+
+      <a href="#premios" class="iso-island" data-island="premios" data-name="Premios & Competiciones" data-hint="1º Premio Nacional City-Go y 🏆 Hack&Win 2026" data-target="#premios" role="button" tabindex="0" aria-label="Ir a la sección de Premios & Competiciones">
+        <g class="iso-island-g" id="iso-group-premios" style="transform-origin: 905px 150px;">
+          <polygon points="810,30 995,30 995,270 810,270" fill="transparent" class="iso-hit-area" />
+          <polygon points="810,30 995,30 995,270 810,270" fill="none" stroke="rgba(46,124,89,0)" stroke-width="2.5" class="iso-outline" />
+
+          <circle cx="854" cy="245" r="2" fill="#ffffff" class="anim-sparkle" />
+          <circle cx="894" cy="265" r="2.5" fill="#ffffff" class="anim-sparkle" style="animation-delay: 0.8s;" />
+          <circle cx="936" cy="325" r="2" fill="#ffffff" class="anim-sparkle" style="animation-delay: 1.4s;" />
+        </g>
+      </a>
+
+
+
+
+      <a href="#contacto" class="iso-island" data-island="contacto" data-name="Contacto & Movilidad" data-hint="Madrid / Ciudad Real · Carnet B y Coche propio" data-target="#contacto" role="button" tabindex="0" aria-label="Ir a la sección de Contacto & Movilidad">
+        <g class="iso-island-g" id="iso-group-contacto" style="transform-origin: 880px 425px;">
+          <polygon points="755,285 998,285 998,568 755,568" fill="transparent" class="iso-hit-area" />
+          <polygon points="755,285 998,285 998,568 755,568" fill="none" stroke="rgba(46,124,89,0)" stroke-width="2.5" class="iso-outline" />
+
+          <ellipse cx="860" cy="475" rx="16" ry="8" fill="rgba(56, 189, 248, 0.35)" class="anim-screen-glow" />
+        </g>
+      </a>
+
+      <g id="diego-traveler" class="robot-glide-companion" transform="translate(380, 255)" style="opacity: 0; pointer-events: none;">
+        
+        <ellipse cx="0" cy="18" rx="22" ry="7" fill="rgba(0,0,0,0.25)" id="walker-shadow" />
+
+        <g id="jetpack-thruster-trail">
+          <ellipse cx="-11" cy="6" rx="4" ry="10" fill="#38bdf8" opacity="0.85" class="anim-thruster-flame" />
+          <ellipse cx="-11" cy="4" rx="2" ry="5" fill="#ffffff" />
+          <ellipse cx="11" cy="6" rx="4" ry="10" fill="#38bdf8" opacity="0.85" class="anim-thruster-flame" style="animation-delay: 0.08s;" />
+          <ellipse cx="11" cy="4" rx="2" ry="5" fill="#ffffff" />
+        </g>
+
+        <g id="robot-sprite-body">
+          <image id="robot-avatar-img" href="assets/robot/robot-chibi-wave.png" x="-36" y="-88" width="72" height="92" preserveAspectRatio="xMidYMid meet" />
+        </g>
+
+        <circle cx="0" cy="-55" r="3" fill="#38bdf8" opacity="0" id="robot-scan-beacon" />
+
+        <g id="robot-station-badge" transform="translate(0, -104)" style="opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;">
+          <rect id="robot-station-badge-bg" x="-115" y="-15" width="230" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" filter="drop-shadow(0 4px 10px rgba(0,0,0,0.4))" />
+          <text id="robot-station-text" x="0" y="2" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#38bdf8">Texto de estación</text>
+        </g>
+
+      </g>
+
+      
+      <g id="fx-wavebrok-marker" style="opacity: 0; pointer-events: none; transition: opacity 0.3s ease;">
+        <ellipse cx="730" cy="204" rx="36" ry="15" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-dasharray="160" stroke-dashoffset="160" id="wavebrok-drawn-circle" />
+        <path d="M 750,198 L 758,208 L 775,192" fill="none" stroke="#22c55e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" id="wavebrok-drawn-check" opacity="0" />
+      </g>
+
+      <g id="fx-soldering-sparks" transform="translate(545, 420)" style="opacity: 0; pointer-events: none; transition: opacity 0.2s ease;">
+        <circle cx="0" cy="0" r="4" fill="#facc15" />
+        <path d="M 0,0 L -8,-10 M 0,0 L 7,-12 M 0,0 L -12,-3 M 0,0 L 10,-5 M 0,0 L -3,-14 M 0,0 L 4,-15" stroke="#f97316" stroke-width="2" stroke-linecap="round" class="anim-sparks-scatter" />
+        <ellipse cx="0" cy="-14" rx="5" ry="3.5" fill="rgba(255,255,255,0.85)" class="anim-smoke-puff" />
+      </g>
+
+      <rect id="fx-camera-flash" x="0" y="0" width="1024" height="572" fill="#ffffff" style="opacity: 0; pointer-events: none; transition: opacity 0.35s ease-out;" />
+
+      <g id="fx-finance-arrow" transform="translate(420, 440)" style="opacity: 0; pointer-events: none; transition: opacity 0.3s ease, transform 0.4s ease;">
+        <path d="M -14,10 L 0,-14 L 14,10 Z" fill="#22c55e" filter="drop-shadow(0 0 8px #22c55e)" />
+        <line x1="0" y1="10" x2="0" y2="34" stroke="#22c55e" stroke-width="4.5" stroke-linecap="round" />
+      </g>
+
+      <g id="fx-trophy-sparkle" transform="translate(890, 180)" style="opacity: 0; pointer-events: none; transition: opacity 0.3s ease;">
+        <path d="M 0,-16 Q 0,0 16,0 Q 0,0 0,16 Q 0,0 -16,0 Q 0,0 0,-16 Z" fill="#fbbf24" filter="drop-shadow(0 0 10px #f59e0b)" class="anim-star-gleam" />
+        <circle cx="0" cy="0" r="4.5" fill="#ffffff" />
+      </g>
+
+      <g id="fx-keys-jingle" transform="translate(840, 400)" style="opacity: 0; pointer-events: none; transition: opacity 0.3s ease;">
+        <text x="0" y="0" font-size="14" fill="#38bdf8" class="anim-note-float-1">✨</text>
+        <circle cx="8" cy="-8" r="3" fill="#38bdf8" class="anim-sparkle" />
+      </g>
+
+      
+
+    </svg>
+
+  </div>
+
+  <div id="iso-hud-tooltip" class="iso-hud-tooltip" aria-hidden="true" role="status">
+    <div class="iso-hud-header">
+      <span class="iso-hud-tag" id="iso-hud-tag">SECCIÓN</span>
+      <span class="iso-hud-hint">Clic para visitar</span>
+    </div>
+    <div class="iso-hud-title" id="iso-hud-title">Título de Sección</div>
+    <div class="iso-hud-desc" id="iso-hud-desc">Descripción detallada de la sección</div>
+  </div>
+
+  <button id="iso-audio-toggle" class="iso-audio-toggle" aria-label="Activar efectos de sonido del taller" title="Efectos de sonido interactivos">
+    <span class="iso-audio-icon" id="iso-audio-icon" aria-hidden="true">🔇</span>
+    <span class="iso-audio-text" id="iso-audio-text">Sonido</span>
+  </button>
+
+  <button id="iso-skip-btn" class="iso-skip-btn" aria-label="Saltar animación y ver sección directamente">
+    <span>Saltar animación</span>
+    <span class="iso-skip-icon" aria-hidden="true">⏭</span>
+  </button>
+
+  <nav class="iso-mobile-chips-bar" aria-label="Acceso rápido por islas del taller">
+    <div class="iso-mobile-chips-scroll">
+      <button class="iso-chip" data-island="premios" data-target="#premios">🏆 Premios</button>
+      <button class="iso-chip" data-island="wavebrok" data-target="#wavebrok">📊 BBDD</button>
+      <button class="iso-chip" data-island="contacto" data-target="#contacto">✉️ Contacto</button>
+    </div>
+  </nav>
+
+  <a href="#hero-intro-bio" class="iso-scroll-down-hint" id="iso-scroll-down-btn" aria-label="Desplazar abajo al contenido">
+    <span class="iso-scroll-chevron" aria-hidden="true">↓</span>
+  </a>
+
+</section>
 
 
 
@@ -117,6 +258,10 @@
               <span class="skill-pill-target">InnovaTE Ciudad Real (3 días) &amp; Telefónica →</span>
             </a>
 
+            <a href="#wavebrok" class="skill-nav-pill">
+              <span class="skill-pill-tag">⚡ OPTIMIZACIÓN &amp; BBDD</span>
+              <span class="skill-pill-target">Wavebrok (-99,2% en SQL Server) →</span>
+            </a>
 
 
 
@@ -147,6 +292,10 @@
             <span>Todos</span>
             <span class="filter-count">4</span>
           </button>
+          <button class="hub-filter-btn" data-filter="bbdd">
+            <span>⚡ BBDD &amp; Backend</span>
+            <span class="filter-count">1</span>
+          </button>
           <button class="hub-filter-btn" data-filter="premios">
             <span>🏆 Premios &amp; Hitos</span>
             <span class="filter-count">3</span>
@@ -154,6 +303,42 @@
         </div>
 
                 <div class="map-grid" id="map-grid">
+          <div class="map-card" data-category="bbdd" data-target="#wavebrok" role="button" tabindex="0" aria-label="Tarjeta: BBDD Wavebrok: Reducción de 51,5 GB a 384 MB. Haz clic para girar y ver detalles.">
+            <div class="map-card-inner">
+              
+              <div class="map-card-front">
+                <div class="map-card-top-meta">
+                  <span class="map-index-chip">01 · BBDD</span>
+                  <span class="map-highlight-pill">-99,24% Espacio</span>
+                  <span class="map-flip-hint" aria-hidden="true">🔄 Girar</span>
+                </div>
+                <div class="map-card-front-title-box">
+                  <h3 class="map-card-title">BBDD Wavebrok: Reducción de 51,5 GB a 384 MB</h3>
+                </div>
+                <div class="map-card-front-action">
+                  <span class="map-flip-prompt">Haz clic para descubrir detalles ↷</span>
+                </div>
+              </div>
+
+              <div class="map-card-back">
+                <div class="map-card-top-meta">
+                  <span class="map-index-chip">01 · BBDD</span>
+                  <span class="map-highlight-pill">-99,24% Espacio</span>
+                  <button type="button" class="map-unflip-btn" title="Volver a la portada" aria-label="Volver a portada">↺</button>
+                </div>
+                <div class="map-card-body">
+                  <h3 class="map-card-back-title">BBDD Wavebrok</h3>
+                  <p>SQL Server real con millones de cotizaciones de Wall Street. Unpivoting dinámico de matrices intradía (78 columnas a filas atómicas), resolución de colisiones en Tickers y normalización estricta 3FN.</p>
+                </div>
+                <div class="map-tags"><span>SQL Server</span><span>Unpivoting</span><span>3FN</span><span>Fintech</span><span>-99,2%</span></div>
+                <div class="map-card-back-cta">
+                  <span>Haz clic de nuevo para ir a la sección</span>
+                  <span class="map-arrow" aria-hidden="true">↓</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
 
 
 
@@ -271,46 +456,153 @@
             </div>
           </div>
 
-          <div class="map-card" data-category="contacto" data-target="#contacto" role="button" tabindex="0" aria-label="Tarjeta: Candidatura & Movilidad Total. Haz clic para girar y ver detalles.">
-            <div class="map-card-inner">
-              
-              <div class="map-card-front">
-                <div class="map-card-top-meta">
-                  <span class="map-index-chip">10 · Incorporación</span>
-                  
-                  <span class="map-flip-hint" aria-hidden="true">🔄 Girar</span>
-                </div>
-                <div class="map-card-front-title-box">
-                  <h3 class="map-card-title">Candidatura & Movilidad Total</h3>
-                </div>
-                <div class="map-card-front-action">
-                  <span class="map-flip-prompt">Haz clic para descubrir detalles ↷</span>
-                </div>
-              </div>
-
-              <div class="map-card-back">
-                <div class="map-card-top-meta">
-                  <span class="map-index-chip">10 · Incorporación</span>
-                  
-                  <button type="button" class="map-unflip-btn" title="Volver a la portada" aria-label="Volver a portada">↺</button>
-                </div>
-                <div class="map-card-body">
-                  <h3 class="map-card-back-title">Candidatura & Contacto</h3>
-                  <p>Disponible para prácticas. Residencia en Consuegra (Toledo), coche propio y desplazamiento inmediato a Ciudad Real, Toledo o Madrid.</p>
-                </div>
-                <div class="map-tags"><span>Disponible Prácticas</span><span>Coche propio</span><span>Ciudad Real / Toledo / Madrid</span></div>
-                <div class="map-card-back-cta">
-                  <span>Haz clic de nuevo para ir a la sección</span>
-                  <span class="map-arrow" aria-hidden="true">↓</span>
-                </div>
-              </div>
-
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
+    <section id="wavebrok" class="story story-wavebrok-pro" aria-labelledby="wavebrok-title" data-block-id="story-wavebrok"><span id="bbdd-wavebrok" class="sr-only"></span>
+      <div class="container-narrow">
+        <a href="#mapa" class="back-to-map" aria-label="Volver a la vista general">← Vista general</a>
+        
+        <div class="story-header">
+          <span class="story-number" aria-hidden="true">SIE</span>
+          <div>
+            <p class="story-tag">Sistemas de Información Empresariales · UCLM ESI · Caso Real</p>
+            <p class="story-read-time">⏱ 4 min de lectura · Ingeniería de Bases de Datos &amp; Rendimiento</p>
+          </div>
+        </div>
+
+        <h2 id="wavebrok-title" class="story-title">Normalización de la BBDD Bursátil para Wavebrok: Reducción del 99,24% de Almacenamiento</h2>
+
+        <div class="story-body">
+          <p>
+            En la asignatura de <em>Sistemas de Información Empresarial</em> (4º curso, ESI Ciudad Real), nos enfrentamos a un reto de ingeniería de datos real: la base de datos de <strong>Wavebrok</strong>, un sistema bursátil con millones de cotizaciones de mercados internacionales, generaba un cuello de botella inasumible.
+          </p>
+          <p>
+            El archivo de transacciones (<code>.LDF</code>) había escalado hasta los <strong>23,4 GB</strong> y el de datos (<code>.MDF</code>) ocupaba <strong>28,1 GB</strong> (un total de 51,5 GB). El modelo original violaba la Primera Forma Normal (1FN) al almacenar tramos horarios de cotización como columnas separadas (<code>15_30</code>, <code>15_35</code>...), mezclaba tipos de texto <code>CHAR(500)</code> para almacenar números simples y arrastraba una grave ambigüedad de claves.
+          </p>
+
+          <div class="storage-gauge-card" role="region" aria-label="Medidor de Reducción de Almacenamiento">
+            <div class="gauge-header">
+              <div>
+                <span class="gauge-kpi-label">Auditoría de Almacenamiento en Disco</span>
+                <h4 class="gauge-kpi-title">Reducción de 51,5 GB a 384 MB</h4>
+              </div>
+              <span class="gauge-badge-pct">-99,24% AHORRO</span>
+            </div>
+
+            <div class="gauge-bars-wrap">
+              <div class="gauge-bar-row">
+                <div class="gauge-bar-label">
+                  <span>🔴 Estado Inicial (V2)</span>
+                  <span class="gauge-val font-mono">51.581 MB (~51,5 GB)</span>
+                </div>
+                <div class="gauge-bar-track">
+                  <div class="gauge-fill fill-log" style="width: 45.4%;" title="Log transaccional .LDF: 23.416 MB (45,4%)">Log 23,4 GB</div>
+                  <div class="gauge-fill fill-data" style="width: 54.6%;" title="Datos .MDF: 28.165 MB (54,6%)">Datos 28,1 GB</div>
+                </div>
+              </div>
+
+              <div class="gauge-bar-row">
+                <div class="gauge-bar-label">
+                  <span>🟢 Modelo Normalizado 3FN (V3)</span>
+                  <span class="gauge-val font-mono" style="color: #2e593e; font-weight: 700;">384,6 MB (0,76%)</span>
+                </div>
+                <div class="gauge-bar-track">
+                  <div class="gauge-fill fill-optimized" style="width: 0.75%; min-width: 3px; padding: 0;" title="Total Optimizado: 384,6 MB (0,75% del original)"></div>
+                  <div class="gauge-fill fill-saved" style="width: 99.25%;" title="Espacio liberado: 51.196 MB">Espacio liberado (99,24%)</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="metrics-table-wrap" role="region" aria-label="Resultados numéricos Wavebrok">
+              <table class="metrics-table">
+                <thead>
+                  <tr>
+                    <th>Fichero / Métrica</th>
+                    <th>Estado Inicial (V2)</th>
+                    <th>Estado Optimizado (V3)</th>
+                    <th>Reducción Real</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Archivo de Log (.LDF)</strong></td>
+                    <td class="font-mono">23.416 MB (23,4 GB)</td>
+                    <td class="font-mono">1 MB</td>
+                    <td class="highlight font-mono">-99,99%</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Archivo de Datos (.MDF)</strong></td>
+                    <td class="font-mono">28.165 MB (28,1 GB)</td>
+                    <td class="font-mono">383,6 MB</td>
+                    <td class="highlight font-mono">-98,61%</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Espacio Total en Disco</strong></td>
+                    <td class="font-mono">51.581 MB (~51,5 GB)</td>
+                    <td class="font-mono">384,6 MB</td>
+                    <td class="highlight font-mono">-99,24% TOTAL</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <aside class="story-highlight">
+            <p class="highlight-label">El reto y los resultados (Qué y Por qué)</p>
+            <p>
+              <strong>El problema de negocio:</strong> El sistema acumulaba cotizaciones intradía repartidas en decenas de columnas horarias, arrastrando tipos sobredimensionados (<code>CHAR(500)</code> para fechas y números simples) y una severa ambigüedad en los identificadores de activos que disparaba el fichero de log y ponía en jaque la consistencia.
+            </p>
+            <p style="margin-top: 10px;">
+              <strong>El resultado alcanzado:</strong> Un modelo relacional en Tercera Forma Normal (3FN) con integridad referencial estricta, desacople de claves y un ahorro real del <strong>99,24% de espacio en disco</strong> (de 51,5 GB a 384 MB), preservando el 100% de la serie temporal bursátil sin pérdida de información.
+            </p>
+          </aside>
+
+          <div class="schema-inspector-card" role="region" aria-label="Inspector visual de esquemas relacionales">
+            <div class="schema-inspector-nav">
+              <span class="inspector-badge font-mono">ARQUITECTURA RELACIONAL</span>
+              <div class="schema-tabs" role="tablist">
+                <button class="schema-tab-btn active" role="tab" aria-selected="true" data-tab-target="schema-v3">
+                  <span>🟢 Modelo Optimizado 3FN (V3)</span>
+                </button>
+                <button class="schema-tab-btn" role="tab" aria-selected="false" data-tab-target="schema-v2">
+                  <span>🔴 Esquema Original Caótico (V2)</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="schema-panel active" id="schema-v3" role="tabpanel">
+              <div class="schema-diagram-box">
+                <img src="wavebrok-esquema-final.png" alt="Esquema final normalizado en Tercera Forma Normal (3FN) para Wavebrok" class="zoomable-image" data-caption="Esquema Relacional 3FN Final: Centralización en EMPRESAS_V3, tablas de hechos atómicas y relaciones normalizadas.">
+                <div class="diagram-overlay-hint">🔍 Haz clic en la imagen para verla en pantalla completa</div>
+              </div>            </div>
+
+            <div class="schema-panel" id="schema-v2" role="tabpanel" hidden>
+              <div class="schema-diagram-grid">
+                <div class="schema-diagram-box">
+                  <img src="wavebrok-antes-1.png" alt="Esquema original desnormalizado parte 1: Tablas maestras sin FK" class="zoomable-image" data-caption="Esquema Original V2: Tablas maestras desnormalizadas sin integridad referencial.">
+                  <p class="diagram-caption-sub">V2: Tablas maestras flotantes sin claves foráneas</p>
+                </div>
+                <div class="schema-diagram-box">
+                  <img src="wavebrok-antes-2.png" alt="Esquema original desnormalizado parte 2: Tablas de cotizaciones horizontales" class="zoomable-image" data-caption="Esquema Original V2: 78 columnas horarias horizontales y CHAR(500) redundante.">
+                  <p class="diagram-caption-sub">V2: Tablas de hechos con matrices intradía no normalizadas</p>
+                </div>
+              </div>
+              <div class="schema-keypoints" style="border-left-color: #d9534f; background: #fff8f8;">
+                <div class="schema-keypoint-item">
+                  <strong style="color: #c9302c;">⚠️ Violación de 1FN y 2FN:</strong> Filas con columnas <code>15_30, 15_35, 15_40...</code> almacenando series temporales horizontales.
+                </div>
+                <div class="schema-keypoint-item">
+                  <strong style="color: #c9302c;">⚠️ Sobredimensionamiento severo:</strong> Campos de texto masivo para almacenar números de 4 dígitos dispararon el fichero <code>.LDF</code> a 23,4 GB.
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
 
 
 

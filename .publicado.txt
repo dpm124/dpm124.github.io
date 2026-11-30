@@ -5,7 +5,11 @@ citygo-ganadores.png
 colours-hackathon.jpg
 diego-profile.jpg
 hackwin-subcampeones.jpg
+hero-isometric-islands.jpg
 script.js
 style.css
+wavebrok-antes-1.png
+wavebrok-antes-2.png
+wavebrok-esquema-final.png
 .nojekyll
 .publicado.txt
