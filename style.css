@@ -2982,3 +2982,6 @@ body.admin-mode-active .admin-live-banner {
 
 /* Sin hero (publicacion parcial): la barra fija siempre visible, deja hueco arriba */
 body.sin-hero main { padding-top: 60px; }
+
+/* Separacion entre parrafos consecutivos en premios/formacion */
+.award-text p + p { margin-top: 12px; }

@@ -4,8 +4,11 @@ assets/robot/robot-chibi-wave.png
 citygo-ganadores.png
 colours-hackathon.jpg
 diego-profile.jpg
+esibuy-logo.svg
 hackwin-subcampeones.jpg
 hero-isometric-islands.jpg
+innovate-cmm.jpg
+innovate-equipo.jpg
 script.js
 style.css
 wavebrok-antes-1.png
