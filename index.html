@@ -59,6 +59,25 @@
       <image href="hero-isometric-islands.jpg" width="1024" height="572" class="iso-base-scene" preserveAspectRatio="none" />
 
       
+      <a href="#proyectos" class="iso-island" data-island="software" data-name="Software & Repos" data-hint="esiBuy, Microservicios y Repositorios GitHub" data-target="#proyectos" role="button" tabindex="0" aria-label="Ir a la sección de Software & Repos">
+        <g class="iso-island-g" id="iso-group-software" style="transform-origin: 180px 170px;">
+          <polygon points="5,15 375,15 480,95 480,240 370,320 240,320 160,325 85,315 5,295" fill="transparent" class="iso-hit-area" />
+          <polygon points="5,15 375,15 480,95 480,240 370,320 240,320 160,325 85,315 5,295" fill="none" stroke="rgba(46,124,89,0)" stroke-width="2.5" class="iso-outline" />
+
+          <circle cx="140" cy="188" r="14" fill="rgba(254, 240, 138, 0.25)" class="anim-lamp-glow" />
+          <rect x="206" y="202" width="2" height="4" fill="#4ade80" class="anim-cursor-blink" />
+          
+          <g class="diego-sitting-character" id="diego-sitting" transform="translate(380, 255)">
+            <ellipse cx="0" cy="8" rx="20" ry="6.5" fill="rgba(0,0,0,0.22)" />
+            <image href="assets/robot/robot-chibi-wave.png" x="-36" y="-88" width="72" height="92" preserveAspectRatio="xMidYMid meet" class="robot-welcome-anim" />
+            <text x="30" y="-70" font-family="'JetBrains Mono', monospace" font-size="12" fill="#10b981" class="anim-note-float-1">&#9834;</text>
+            <text x="38" y="-85" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8" class="anim-note-float-2">&#9835;</text>
+          </g>
+
+            
+          </g>
+        </g>
+      </a>
 
       <a href="#wavebrok" class="iso-island" data-island="wavebrok" data-name="BBDD Wavebrok" data-hint="Reducción del 99,24% y normalización 3FN en SQL Server" data-target="#wavebrok" role="button" tabindex="0" aria-label="Ir a la sección de BBDD Wavebrok">
         <g class="iso-island-g" id="iso-group-wavebrok" style="transform-origin: 695px 150px;">
@@ -80,8 +99,34 @@
         </g>
       </a>
 
+      <a href="#hardware" class="iso-island" data-island="hardware" data-name="Hardware Lab" data-hint="Reparación de mandos de Nintendo y montaje de ordenadores." data-target="#hardware" role="button" tabindex="0" aria-label="Ir a la sección de Hardware Lab">
+        <g class="iso-island-g" id="iso-group-hardware" style="transform-origin: 585px 340px;">
+          <polygon points="430,215 745,215 745,465 430,465" fill="transparent" class="iso-hit-area" />
+          <polygon points="430,215 745,215 745,465 430,465" fill="none" stroke="rgba(46,124,89,0)" stroke-width="2.5" class="iso-outline" />
 
+          <circle cx="560" cy="275" r="2.5" fill="#22c55e" class="anim-led-blink" />
+          <circle cx="580" cy="275" r="2" fill="#3b82f6" class="anim-led-blink" style="animation-delay: 0.5s;" />
+        </g>
+      </a>
 
+      <a href="#fotos" class="iso-island" data-island="fotos" data-name="Datos & Fotos" data-hint="Base de datos personal con más de 1 TB de multimedia, bien ordenada." data-target="#fotos" role="button" tabindex="0" aria-label="Ir a la sección de Datos & Fotos">
+        <g class="iso-island-g" id="iso-group-fotos" style="transform-origin: 155px 440px;">
+          <polygon points="5,315 305,315 305,568 5,568" fill="transparent" class="iso-hit-area" />
+          <polygon points="5,315 305,315 305,568 5,568" fill="none" stroke="rgba(46,124,89,0)" stroke-width="2.5" class="iso-outline" />
+
+          <circle cx="218" cy="488" r="1.5" fill="#10b981" class="anim-led-blink" />
+          <circle cx="218" cy="494" r="1.5" fill="#10b981" class="anim-led-blink" style="animation-delay: 0.3s;" />
+        </g>
+      </a>
+
+      <a href="#finanzas" class="iso-island" data-island="finanzas" data-name="Motor Finanzas" data-hint="Vitalia, mi app personal: ahorros, salud (gimnasio y medicación), eventos y agenda universitaria para exámenes y estudios." data-target="#finanzas" role="button" tabindex="0" aria-label="Ir a la sección de Motor Finanzas">
+        <g class="iso-island-g" id="iso-group-finanzas" style="transform-origin: 390px 460px;">
+          <polygon points="260,355 520,355 520,568 260,568" fill="transparent" class="iso-hit-area" />
+          <polygon points="260,355 520,355 520,568 260,568" fill="none" stroke="rgba(46,124,89,0)" stroke-width="2.5" class="iso-outline" />
+
+          <line x1="395" y1="488" x2="430" y2="472" stroke="#22c55e" stroke-width="2" class="anim-chart-line" />
+        </g>
+      </a>
 
       <a href="#contacto" class="iso-island" data-island="contacto" data-name="Contacto & Movilidad" data-hint="Madrid / Ciudad Real · Carnet B y Coche propio" data-target="#contacto" role="button" tabindex="0" aria-label="Ir a la sección de Contacto & Movilidad">
         <g class="iso-island-g" id="iso-group-contacto" style="transform-origin: 880px 425px;">
@@ -173,8 +218,12 @@
   <nav class="iso-mobile-chips-bar" aria-label="Acceso rápido por islas del taller">
     <div class="iso-mobile-chips-scroll">
       <button class="iso-chip" data-island="premios" data-target="#premios">🏆 Premios</button>
+      <button class="iso-chip" data-island="hardware" data-target="#hardware">🛠️ Hardware</button>
       <button class="iso-chip" data-island="wavebrok" data-target="#wavebrok">📊 BBDD</button>
+      <button class="iso-chip" data-island="fotos" data-target="#fotos">📸 Fotos</button>
+      <button class="iso-chip" data-island="finanzas" data-target="#finanzas">📈 Finanzas</button>
       <button class="iso-chip" data-island="contacto" data-target="#contacto">✉️ Contacto</button>
+      <button class="iso-chip" data-island="software" data-target="#proyectos">💻 Repos</button>
     </div>
   </nav>
 

@@ -1170,6 +1170,14 @@ document.addEventListener('DOMContentLoaded', () => {
       if (targetEl) {
         targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
         try { history.pushState(null, '', targetSelector); } catch (_) {}
+      } else {
+        // Seccion aun no publicada: aviso en lugar de scroll
+        const aviso = document.getElementById('toast-notification');
+        if (aviso) {
+          aviso.textContent = '🚧 Esta sección está en desarrollo: próximamente.';
+          aviso.classList.add('active');
+          setTimeout(() => aviso.classList.remove('active'), 3200);
+        }
       }
 
       setTimeout(() => {
