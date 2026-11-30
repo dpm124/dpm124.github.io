@@ -485,7 +485,7 @@ document.addEventListener('DOMContentLoaded', () => {
     pitchBtn.addEventListener('click', () => {
       const pitchText = `Diego Palomino Moreno · Perfil Técnico de Ingeniería del Software
 🎓 4º Grado en Ingeniería Informática (Mención Software) · UCLM ESI Ciudad Real
-🏆 1º Premio Nacional Hackathon #OperaciónVidA (City-Go) entre 46 proyectos
+🏆 1º Premio Hackathon #OperaciónVidA (City-Go) entre 46 proyectos
 🥈 Subcampeón Hack&Win 2026 (Ciberseguridad, IoT & CTF)
 🌐 Programa Líderes Digitales Universitarios · Red de Cátedras Telefónica
 ⚡ Especialidad: Optimización BBDD (SQL Server -99,2%), Microservicios (Spring Boot/Docker), Algoritmia IA
