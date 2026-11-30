@@ -1,0 +1,8 @@
+index.html
+assets/robot/robot-chibi-cheer.png
+assets/robot/robot-chibi-wave.png
+diego-profile.jpg
+script.js
+style.css
+.nojekyll
+.publicado.txt
