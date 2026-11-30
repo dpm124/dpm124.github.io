@@ -634,6 +634,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const fxTrophySparkle   = document.getElementById('fx-trophy-sparkle');
   const fxKeysJingle      = document.getElementById('fx-keys-jingle');
 
+  // Sin hero (publicacion parcial): la barra superior se ve siempre y el resto de este bloque no aplica
+  if (!document.getElementById('hero-interactive-universe')) {
+    document.body.classList.add('sin-hero');
+    if (navbar) navbar.classList.add('navbar-visible', 'navbar-scrolled');
+  }
+
   if (!isoViewport || isoIslands.length === 0) return;
 
   // ESCALA DEL MONIGOTE: 1.15x sobre su tamaño nativo grande para máxima presencia

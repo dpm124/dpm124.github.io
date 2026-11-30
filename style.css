@@ -2979,3 +2979,6 @@ body.admin-mode-active .admin-live-banner {
   hyphens: auto;
   -webkit-hyphens: auto;
 }
+
+/* Sin hero (publicacion parcial): la barra fija siempre visible, deja hueco arriba */
+body.sin-hero main { padding-top: 60px; }
