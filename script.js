@@ -668,8 +668,8 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Base de datos personal con más de 1 TB de multimedia, bien ordenada.'
     },
     finanzas: {
-      tag: 'FINANZAS CUANTITATIVAS',
-      title: 'Motor de Finanzas 📈',
+      tag: 'APP PERSONAL',
+      title: 'Vitalia: mi app personal 📱',
       desc: 'Vitalia, mi app personal: ahorros, salud (gimnasio y medicación), eventos y agenda universitaria para exámenes y estudios.'
     },
     contacto: {
@@ -1088,7 +1088,7 @@ document.addEventListener('DOMContentLoaded', () => {
     premios:   { x: 885, y: 200, badge: '🏆 Premios: Hackathons y Hack&Win' },
     hardware:  { x: 590, y: 340, badge: '🔧 Reparación de mandos y montaje de PCs' },
     finanzas:  { x: 390, y: 460, badge: '📈 Vitalia: mi app personal' },
-    datos:     { x: 210, y: 380, badge: '📸 +1 TB de multimedia ordenada' },
+    fotos:     { x: 210, y: 380, badge: '📸 +1 TB de multimedia ordenada' },
     contacto:  { x: 840, y: 440, badge: '🚗 Disponible en Madrid, Toledo y Ciudad Real' }
   };
 
@@ -1301,14 +1301,14 @@ document.addEventListener('DOMContentLoaded', () => {
           fxSolderingSparks.style.opacity = '1';
         }
       } else if (stationId === 'finanzas') {
-        // 4. MOTOR FINANZAS: Flecha ascendente salta y sonido de caja registradora
+        // 4. VITALIA (APP PERSONAL): Flecha ascendente salta y sonido de caja registradora
         setRobotSprite('cheer');
         playSfx('cash');
         if (fxFinanceArrow) {
           fxFinanceArrow.style.opacity = '1';
           fxFinanceArrow.setAttribute('transform', 'translate(420, 420)');
         }
-      } else if (stationId === 'datos') {
+      } else if (stationId === 'fotos') {
         // 5. DATOS & FOTOS: Flash fotográfico completo de la cámara réflex y obturador
         setRobotSprite('wave');
         playSfx('shutter');
