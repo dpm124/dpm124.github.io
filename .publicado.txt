@@ -6,6 +6,8 @@ colours-hackathon.jpg
 diego-profile.jpg
 hackwin-subcampeones.jpg
 hero-isometric-islands.jpg
+hola-doctor-poster.jpg
+hola-doctor.mp4
 innovate-cmm.jpg
 innovate-equipo.jpg
 script.js

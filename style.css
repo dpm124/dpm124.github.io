@@ -2990,3 +2990,12 @@ body.sin-hero main { padding-top: 60px; }
 .project-cards { align-items: stretch; }
 .project-card > p { text-align: justify; hyphens: auto; }
 .project-card .repo-links-group { margin-top: auto; }
+
+/* Premio COLOURS: foto + vídeo de la propuesta */
+.award-media { display: grid; grid-template-columns: minmax(0, 1fr) 232px; gap: 16px; align-items: stretch; margin-top: 12px; }
+.award-media figure { margin: 0; display: flex; flex-direction: column; }
+.award-media-frame { border-radius: 8px; overflow: hidden; border: 1px solid #e5e5df; flex: 1; display: flex; flex-direction: column; }
+.award-media-frame img { flex: 1; min-height: 0; height: 100%; }
+.award-media-video video { width: 100%; aspect-ratio: 464 / 720; border-radius: 8px; border: 1px solid #e5e5df; background: #000; display: block; }
+.award-media-video figcaption { font-family: 'Inter', sans-serif; font-size: 0.72rem; color: #666; margin-top: 6px; }
+@media (max-width: 720px) { .award-media { grid-template-columns: 1fr; } .award-media-video { max-width: 260px; } }

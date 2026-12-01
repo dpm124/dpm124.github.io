@@ -670,7 +670,7 @@ document.addEventListener('DOMContentLoaded', () => {
     finanzas: {
       tag: 'APP PERSONAL',
       title: 'Vitalia: mi app personal 📱',
-      desc: 'Vitalia, mi app personal: ahorros, salud (gimnasio y medicación), eventos y agenda universitaria para exámenes y estudios.'
+      desc: 'Vitalia, mi app personal: ahorros, salud (gimnasio y medicación) y agenda universitaria para exámenes y estudios.'
     },
     contacto: {
       tag: 'MOVILIDAD Y CONTACTO',
