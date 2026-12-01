@@ -488,7 +488,7 @@ document.addEventListener('DOMContentLoaded', () => {
 🏆 1º Premio Hackathon #OperaciónVidA (City-Go) entre 46 proyectos
 🥈 Subcampeón Hack&Win 2026 (Ciberseguridad, IoT & CTF)
 🌐 Programa Líderes Digitales Universitarios · Red de Cátedras Telefónica
-⚡ Especialidad: Optimización BBDD (SQL Server -99,2%), Microservicios (Spring Boot/Docker), Algoritmia IA
+⚡ Especialidad: Optimización BBDD (SQL Server -99,2%), Microservicios (Spring Boot/Docker)
 📍 Residencia: Consuegra (Toledo) · Coche propio y movilidad total (Toledo, Madrid, Ciudad Real)
 🗣️ B2 Inglés · ✉️ 12diegopm@gmail.com · 🔗 linkedin.com/in/diego-palomino-moreno-0198bb32b/`;
 

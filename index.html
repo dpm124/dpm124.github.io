@@ -825,7 +825,7 @@
         <header class="section-header">
           <div class="section-badge-tag">Ingeniería &amp; Código Abierto</div>
           <h2 id="projects-heading">Proyectos de Software &amp; Repositorios</h2>
-          <p>Plataformas completas desarrolladas con arquitectura modular, control de calidad y repositorios públicos en GitHub:</p>
+          <p>Proyectos de clase hechos en grupo y con el código público en GitHub:</p>
         </header>
 
         <div class="project-cards">
@@ -842,10 +842,10 @@
             </div>
 
             <p>
-              <strong>Contexto:</strong> Proyecto de una asignatura integrada de cuatro materias (seguridad del software, calidad de sistemas, gestión de proyectos y procesos software) en la ESI de Ciudad Real, trabajado con Scrum a lo largo de tres sprints.
+              <strong>De qué va:</strong> Proyecto de clase en grupo: una tienda online que hicimos con Scrum, en tres sprints, para cuatro asignaturas a la vez (seguridad, calidad del software, gestión de proyectos y procesos).
             </p>
             <p style="margin-top: 8px;">
-              <strong>Qué construimos:</strong> En los sprints 1 y 2, entre seis personas, una tienda online con backend en Spring Boot y MongoDB y frontend en Angular: registro y login con verificación en dos pasos, catálogo, carrito y pedidos, reseñas, lista de deseos y panel de administración. En el sprint 3 el proyecto se intercambió con otro equipo y nos tocó mantener código heredado: refuerzo de seguridad (doble verificación para vendedores, cifrado de datos bancarios, bloqueo tras intentos fallidos), arreglos de calidad con SonarQube y una versión móvil del frontend.
+              <strong>Qué hicimos:</strong> En los dos primeros sprints éramos seis y montamos la tienda: backend con Spring Boot y MongoDB, frontend en Angular, registro y login con doble verificación, catálogo, carrito, pedidos, reseñas y panel de administración. En el tercero se intercambiaron los proyectos entre equipos: heredamos el código de otros y nos tocó mantenerlo. Reforzamos la seguridad (doble verificación para vendedores, cifrado de datos bancarios, bloqueo tras intentos fallidos), corregimos lo que marcaba SonarQube y adaptamos el frontend a móvil.
             </p>
 
             <div class="arch-pills-wrap">
@@ -892,10 +892,10 @@
             </div>
 
             <p>
-              <strong>Contexto:</strong> Plataforma de venta de entradas para espectáculos, desarrollada en equipo en la ESI de Ciudad Real y dividida en tres repositorios: un frontend y dos microservicios independientes.
+              <strong>De qué va:</strong> Proyecto de clase en grupo: una plataforma para vender entradas de espectáculos, partida en tres repositorios (un frontend y dos microservicios).
             </p>
             <p style="margin-top: 8px;">
-              <strong>Qué construimos:</strong> Un frontend en Angular con catálogo de espectáculos, sala de espera virtual para repartir los picos de tráfico y pago con Stripe. Un microservicio de usuarios (registro, login, recuperación de contraseña por correo y medidas de seguridad del OWASP Top 10) y otro de entradas (reserva de asientos numerados y zonas, pagos con Stripe y entradas en PDF enviadas por correo).
+              <strong>Qué hicimos:</strong> El frontend es una web en Angular donde ves los espectáculos, esperas en una cola virtual cuando hay mucha demanda y pagas con Stripe. Un microservicio se encarga de los usuarios (registro, login y recuperar la contraseña por correo) y el otro de las entradas (elegir asientos o zonas, cobrar y enviarte la entrada en PDF por correo).
             </p>
 
             <div class="arch-pills-wrap">
@@ -940,10 +940,10 @@
             </div>
 
             <p>
-              <strong>Contexto:</strong> Práctica de la asignatura Sistemas Distribuidos: un sistema para reproducir y emitir audio entre varios nodos de una red.
+              <strong>De qué va:</strong> Práctica de Sistemas Distribuidos: un reproductor de música repartido en varios programas que se hablan por red.
             </p>
             <p style="margin-top: 8px;">
-              <strong>Qué construimos:</strong> Un servidor multimedia que indexa colecciones de audio y gestiona listas de reproducción, un reproductor que recibe el audio y lo reproduce con GStreamer, un control remoto (play, pausa, stop) y un servicio de eventos que avisa a todos los nodos en tiempo real. Los nodos se comunican con ZeroC ICE y hay pruebas de estabilidad y de listas de reproducción con concurrencia.
+              <strong>Qué hicimos:</strong> Un servidor que guarda y organiza la música y las listas, un reproductor que recibe el audio y lo toca, y un mando a distancia (play, pausa, stop). Un servicio de avisos mantiene a todos al día en tiempo real. Está hecho en Python con ZeroC ICE y GStreamer, y con pruebas para comprobar que aguanta varias peticiones a la vez.
             </p>
 
             <div class="arch-pills-wrap">
@@ -979,10 +979,10 @@
             </div>
 
             <p>
-              <strong>Contexto:</strong> Un microservicio REST para gestionar identidades de usuario, documentado en español.
+              <strong>De qué va:</strong> Un servicio pequeño en Python que se encarga solo de usuarios y permisos, para que otras aplicaciones lo usen para identificar a la gente.
             </p>
             <p style="margin-top: 8px;">
-              <strong>Qué incluye:</strong> Usuarios con roles y permisos por rol, tokens de autenticación, contraseñas que nunca se guardan en texto plano y consultas SQL parametrizadas. Separa rutas, lógica de negocio y persistencia en capas, corre en un contenedor Docker sin permisos de administrador, trae un cliente de línea de comandos y tests con pytest.
+              <strong>Qué hay dentro:</strong> Usuarios con roles (qué puede hacer cada uno), tokens para identificarlos y contraseñas que nunca se guardan en texto plano. Está separado en capas (rutas, lógica y base de datos), se ejecuta en Docker y tiene tests con pytest.
             </p>
 
             <div class="arch-pills-wrap">
