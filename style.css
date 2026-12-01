@@ -2985,3 +2985,8 @@ body.sin-hero main { padding-top: 60px; }
 
 /* Separacion entre parrafos consecutivos en premios/formacion */
 .award-text p + p { margin-top: 12px; }
+
+/* Proyectos: tarjetas de la misma altura por fila, enlaces abajo y texto justificado */
+.project-cards { align-items: stretch; }
+.project-card > p { text-align: justify; hyphens: auto; }
+.project-card .repo-links-group { margin-top: auto; }
